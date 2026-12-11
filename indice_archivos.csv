@@ -1,0 +1,11 @@
+archivo,original,fecha,laser,config,potencia_mW,promedios,notas
+laser1_con_littrow_avg50.csv,49672.csv,2026-12-09,L1,con Littrow,,50,span 50 MHz
+laser1_con_littrow_avg200.csv,36851.csv,2026-12-09,L1,con Littrow,,200,
+laser1_sin_littrow_avg200.csv,452368.csv,2026-12-09,L1,sin Littrow,,200,
+laser2_con_littrow_avg50.csv,52355.csv,2026-12-09,L2,con Littrow,,50,"inestable, saltos de modo; pico electronico ~41.5 MHz; span 150 MHz"
+laser3_sin_littrow_avg200.csv,l3.csv,2026-12-09,L3,sin Littrow,,200,pico ~83.666 MHz segun bitacora
+piso_ruido_avg100.csv,floor.csv,2026-12-09,-,luz bloqueada,,100,medido centrado en 2 GHz; no sirve para restar
+butterfly_L1_10mW_avg200.csv,0001.csv,2026-12-11,L1 butterfly,butterfly,10.0,200,"centro 84.16 MHz, span 20 MHz"
+butterfly_L2_10mW_avg200.csv,0002.csv,2026-12-11,L2 butterfly,butterfly,10.4,200,10.49 mW en la bitacora; 10.4 mW en el readme
+butterfly_L1_16mW_avg200_a.csv,0003.csv,2026-12-11,L1 butterfly,butterfly,16.0,200,se movio el espejo del camino sin AOM (acople)
+butterfly_L1_16mW_avg200_b.csv,0004.csv,2026-12-11,L1 butterfly,butterfly,16.0,200,"mismas condiciones que 0003, para ver las oscilaciones"
